@@ -133,3 +133,8 @@ This documentation serves as context when developing features and can be used wi
 The following environment variables must be set:
 
 - `SQLITE_DB_PATH`: Full path to the SQLite database file you want to explore
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/hannesrudolph-sqlite-explorer-fastmcp-mcp-server).
+
